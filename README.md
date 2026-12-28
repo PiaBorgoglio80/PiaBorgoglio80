@@ -2,39 +2,36 @@
 
 **Full Stack Software Developer | TypeScript · React · Next.js · Node.js · NestJS**
 
-Desarrollo aplicaciones web y soluciones de software para necesidades operativas reales. Trabajo con frontend, backend, integración de servicios, bases de datos y testing, con especial interés en la mantenibilidad y la seguridad.
+Desarrollo software para resolver problemas operativos reales, combinando frontend, backend, integración de servicios y calidad de software.
 
-## Qué hago
+## Experiencia y proyectos
 
-- Desarrollo de funcionalidades de extremo a extremo en aplicaciones empresariales.
-- Implementación de APIs REST, lógica de negocio, autenticación y autorización.
-- Integración de servicios, automatización de procesos y resolución de incidencias.
-- Trabajo con microservicios, plataformas multitenant y persistencia relacional y no relacional.
-- Validación funcional, pruebas automatizadas y colaboración técnica.
+### SOS · Desarrollo de software empresarial
+Experiencia en desarrollo Full Stack en el sector de seguridad tecnológica. El código empresarial y la información interna permanecen privados.
 
-## Tecnologías
+### Berck Food · E-commerce
+Aplicación web para un negocio gastronómico, con menú digital, categorías, promociones, variantes de productos y carrito de pedidos.
 
-| Área | Herramientas |
+[Ver el sitio publicado](https://berck-food.netlify.app/)
+
+### Experiencia complementaria
+- Monetae — Backend Developer.
+- Fullness Health — Full Stack Developer.
+- Henry — Teaching Assistant.
+
+## Stack técnico
+
+| Área | Tecnologías |
 | --- | --- |
 | Frontend | TypeScript, JavaScript, React, Next.js |
 | Backend | Node.js, NestJS, Express, Python, FastAPI |
 | Datos | PostgreSQL, MongoDB, Redis, MySQL, Prisma, TypeORM |
 | Herramientas | Git, Docker, Swagger/OpenAPI, n8n |
 
-## Proyectos públicos seleccionados
+## Código público
 
-### Baldecash — evaluación técnica full stack
+[Ver repositorios](https://github.com/PiaBorgoglio80?tab=repositories)
 
-Gestión de usuarios con autenticación JWT, permisos por rol y operaciones CRUD.
+## Contacto
 
-- [Backend — NestJS, TypeORM y MySQL](https://github.com/PiaBorgoglio80/baldecash-backend)
-- [Frontend — React, TypeScript y Vite](https://github.com/PiaBorgoglio80/baldecash-frontend)
-
-Los repositorios incluyen documentación de configuración y funcionalidades. El código de proyectos empresariales privados no se distribuye aquí.
-
-## Formación e idiomas
-
-- Full Stack Developer — Henry.
-- Español nativo · Inglés B2.
-
-[LinkedIn](https://www.linkedin.com/in/pia-borgoglio/)
+[LinkedIn](https://www.linkedin.com/in/pia-borgoglio/) · Argentina · Español nativo · Inglés B2.
